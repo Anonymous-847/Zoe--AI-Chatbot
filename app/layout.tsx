@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Zoe -The AI Chatbot",
-  description: "The AI Chatbot ",
+  description: "Zoe is your smart digital companion—designed to assist, guide, and simplify your daily tasks. From answering questions to automating workflows, Zoe blends intelligence with personality, making every interaction smooth, fast, and helpful.",
 };
 
 export default function RootLayout({

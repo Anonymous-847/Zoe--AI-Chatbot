@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🤖 Zoe AI Assistant
 
-## Getting Started
+Zoe is a friendly, brilliant, and slightly witty AI assistant built with **Next.js**, **LangChain**, and **Mistral AI**. This project showcases a modern full-stack implementation of a conversational AI with a distinct personality and a sleek, glassmorphic UI.
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Mistral AI](https://img.shields.io/badge/Mistral_AI-FF6800?style=for-the-badge&logo=mistralai&logoColor=white)
 
+---
+
+## ✨ Features
+
+-   **🧠 Intelligent Conversation:** Powered by Mistral AI's latest models via LangChain for high-quality reasoning.
+-   **💃 Distinct Personality:** Zoe isn't just a bot; she's programmed to be witty, concise, and engaging.
+-   **💬 Context-Aware Chat:** Full support for conversation history, allowing Zoe to remember previous messages in the session.
+-   **🎨 Cinematic UI:** A beautiful dark-themed interface featuring animated background blobs, glassmorphism, and responsive design.
+-   **⚡ Edge Ready:** Built using Next.js App Router for optimal performance and SEO.
+
+## 🛠️ Tech Stack
+
+-   **Frontend:** Next.js 15, Tailwind CSS, Framer Motion
+-   **Backend:** Next.js Route Handlers (Edge-compatible)
+-   **AI Framework:** LangChain.js
+-   **LLM:** Mistral AI (`mistral-small-latest`)
+-   **Icons:** Lucide React
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+git clone https://github.com/Anonymous-847/Zoe--AI-Chatbot.git
+cd Zoe--AI-Chatbot
+npm install
