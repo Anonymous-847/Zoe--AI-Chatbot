@@ -34,3 +34,10 @@ Zoe is a friendly, brilliant, and slightly witty AI assistant built with **Next.
 git clone https://github.com/Anonymous-847/Zoe--AI-Chatbot.git
 cd Zoe--AI-Chatbot
 npm install
+```
+
+### 1. Get API key from Mistral
+- goto the https://admin.mistral.ai/organization/api-keys
+- Get API key for free 
+- create a .env.local file and store MISTRAL_API_KEY=your_api_key
+---
