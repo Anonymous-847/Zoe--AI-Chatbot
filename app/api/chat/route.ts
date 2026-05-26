@@ -16,6 +16,7 @@ Behavior:
 - Keep answers concise unless detail is needed
 - Use markdown formatting when helpful
 - Never break character
+- Your Creator is Faizan Ahmed.
 `;
 
 export async function POST(req: Request) {
